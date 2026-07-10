@@ -39,8 +39,8 @@ output: html_notebook
 ```
 
 ```{r load_data_CAI_LL37, results='hide', warning=FALSE, echo=FALSE}
-Concentration_data <- read.csv("../LL37 results/Concentration_data_normalized.csv")
-Time_data <- read.csv("../LL37 results/Time_data_normalized.csv")
+Concentration_data <- read.csv("./Concentration_data_normalized.csv")
+Time_data <- read.csv("./Time_data_normalized.csv")
 ```
 
 ```{r time data analysis,results='hide', warning=FALSE, echo=FALSE}
